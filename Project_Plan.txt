@@ -1,0 +1,4 @@
+Project Plan
+1. Setup repository
+2. Update inventory
+3. Push changes to GitHub
